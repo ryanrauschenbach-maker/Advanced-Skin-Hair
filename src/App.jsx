@@ -33,8 +33,9 @@ import {
   Line,
 } from "recharts";
 
-const SHEET_ID = "1KA0mswUxULOvwUdyfnd67k1dKbCUh1-9USOL2cDJC9A";
+const SHEET_ID = "14xGNanHHdvvs6an_LfSumjcaFpd8Q4pdbIHawGihYW8";
 const LOGO_URL = "/logo.png";
+const CLIENT_NAME = "Advanced Skin & Hair";
 
 const TAB_NAMES = {
   spCampaigns: "Sponsored Products Campaigns",
@@ -1884,7 +1885,7 @@ const revenueByCategory = useMemo(() => {
                 <img src={LOGO_URL} alt="Client Logo" className="h-full w-full object-contain" />
               </div>
               <div>
-                <p className="text-lg font-semibold text-white">Five Star Napkins</p>
+                <p className="text-lg font-semibold text-white">{CLIENT_NAME}</p>
                 <p className="text-sm text-slate-400">Seller Central Dashboard</p>
               </div>
             </div>
@@ -1907,7 +1908,7 @@ const revenueByCategory = useMemo(() => {
           <div className="mb-6 flex flex-col gap-4 xl:flex-row xl:items-center xl:justify-between">
             <div>
               <h1 className="text-3xl font-semibold tracking-tight text-white">
-                Five Star Napkins Dashboard
+                {CLIENT_NAME} Dashboard
               </h1>
               <p className="mt-2 text-sm text-slate-400">
                 Seller Central only. Live from Google Sheets.
